@@ -1,0 +1,126 @@
+[
+  {
+    "id": "job-001",
+    "title": "Kitchen Sink Repair",
+    "timeWindow": "9:00 AM - 11:00 AM",
+    "area": "Koramangala, Bangalore",
+    "status": "completed",
+    "customerNote": "Leaking pipe under the kitchen sink, water pooling on the floor.",
+    "completionNote": "Test completion note from curl",
+    "completedAt": "2026-04-17T08:29:41.663Z"
+  },
+  {
+    "id": "job-002",
+    "title": "Full House Deep Cleaning",
+    "timeWindow": "10:00 AM - 2:00 PM",
+    "area": "Indiranagar, Bangalore",
+    "status": "completed",
+    "customerNote": "3BHK apartment, please bring extra supplies for bathroom tiles.",
+    "completionNote": "Job done",
+    "completedAt": "2026-04-17T08:33:15.594Z"
+  },
+  {
+    "id": "job-003",
+    "title": "AC Installation - Split Unit",
+    "timeWindow": "11:00 AM - 1:00 PM",
+    "area": "HSR Layout, Bangalore",
+    "status": "in_progress",
+    "customerNote": "1.5 ton split AC, bedroom on second floor. Bracket already installed."
+  },
+  {
+    "id": "job-004",
+    "title": "Electrical Wiring Inspection",
+    "timeWindow": "2:00 PM - 4:00 PM",
+    "area": "Whitefield, Bangalore",
+    "status": "pending",
+    "customerNote": "Frequent power trips in the living room circuit. Might need rewiring."
+  },
+  {
+    "id": "job-005",
+    "title": "Pest Control - Cockroach Treatment",
+    "timeWindow": "9:00 AM - 10:30 AM",
+    "area": "JP Nagar, Bangalore",
+    "status": "pending",
+    "customerNote": "Kitchen and bathroom areas mainly. Have a pet dog, need pet-safe chemicals."
+  },
+  {
+    "id": "job-006",
+    "title": "Bathroom Waterproofing",
+    "timeWindow": "8:00 AM - 12:00 PM",
+    "area": "Marathahalli, Bangalore",
+    "status": "pending",
+    "customerNote": "Seepage on the wall adjacent to bathroom. Tiles may need to be removed."
+  },
+  {
+    "id": "job-007",
+    "title": "Geyser Repair",
+    "timeWindow": "3:00 PM - 4:30 PM",
+    "area": "BTM Layout, Bangalore",
+    "status": "in_progress",
+    "customerNote": "Water not heating up. Thermostat might be faulty. Brand: Havells 15L."
+  },
+  {
+    "id": "job-008",
+    "title": "Carpenter - Wardrobe Door Fix",
+    "timeWindow": "10:00 AM - 12:00 PM",
+    "area": "Electronic City, Bangalore",
+    "status": "pending",
+    "customerNote": "Sliding wardrobe door came off the track. Need new rollers."
+  },
+  {
+    "id": "job-009",
+    "title": "Painting - 2 Bedroom Walls",
+    "timeWindow": "9:00 AM - 5:00 PM",
+    "area": "Jayanagar, Bangalore",
+    "status": "pending",
+    "customerNote": "Asian Paints Royale, shade: Vanilla Cream. Walls already prepped."
+  },
+  {
+    "id": "job-010",
+    "title": "RO Water Purifier Service",
+    "timeWindow": "11:00 AM - 12:00 PM",
+    "area": "Sarjapur Road, Bangalore",
+    "status": "pending",
+    "customerNote": "Annual maintenance. Filter change and UV lamp replacement needed."
+  },
+  {
+    "id": "job-011",
+    "title": "CCTV Camera Installation",
+    "timeWindow": "1:00 PM - 4:00 PM",
+    "area": "Yelahanka, Bangalore",
+    "status": "pending",
+    "customerNote": "4 cameras, 2 outdoor + 2 indoor. DVR setup with phone app config."
+  },
+  {
+    "id": "job-012",
+    "title": "Washing Machine Repair",
+    "timeWindow": "4:00 PM - 5:30 PM",
+    "area": "Hebbal, Bangalore",
+    "status": "in_progress",
+    "customerNote": "Front load LG, drum not spinning. Error code DE showing on display."
+  },
+  {
+    "id": "job-013",
+    "title": "Sofa Shampooing - L-Shape",
+    "timeWindow": "10:00 AM - 12:00 PM",
+    "area": "Bellandur, Bangalore",
+    "status": "pending",
+    "customerNote": "Fabric sofa, light grey color. Some coffee and food stains."
+  },
+  {
+    "id": "job-014",
+    "title": "Gas Stove Repair",
+    "timeWindow": "3:00 PM - 4:00 PM",
+    "area": "Rajajinagar, Bangalore",
+    "status": "pending",
+    "customerNote": "2 out of 4 burners not igniting. Auto-ignition clicking but no flame."
+  },
+  {
+    "id": "job-015",
+    "title": "Door Lock Replacement",
+    "timeWindow": "5:00 PM - 6:00 PM",
+    "area": "MG Road, Bangalore",
+    "status": "pending",
+    "customerNote": "Main door deadbolt lock jammed. Need a new Godrej lock installed."
+  }
+]
