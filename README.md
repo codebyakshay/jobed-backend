@@ -21,7 +21,7 @@ A RESTful API for managing home service jobs — built with Express.js and TypeS
 ### Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/codebyakshay/jobed-backend.git
 cd jobed-backend
 npm install
 ```
@@ -95,11 +95,11 @@ Marks a job as completed by providing a completion note.
 
 **Error Responses**:
 
-| Status | Condition | Body |
-|--------|-----------|------|
-| `400`  | Note missing, too short (< 5 chars), or too long (> 500 chars) | `{ "error": "<validation message>" }` |
-| `404`  | Job ID doesn't exist | `{ "error": "Job not found" }` |
-| `409`  | Job already completed | `{ "error": "Job already completed" }` |
+| Status | Condition                                                      | Body                                   |
+| ------ | -------------------------------------------------------------- | -------------------------------------- |
+| `400`  | Note missing, too short (< 5 chars), or too long (> 500 chars) | `{ "error": "<validation message>" }`  |
+| `404`  | Job ID doesn't exist                                           | `{ "error": "Job not found" }`         |
+| `409`  | Job already completed                                          | `{ "error": "Job already completed" }` |
 
 ### `GET /health`
 
